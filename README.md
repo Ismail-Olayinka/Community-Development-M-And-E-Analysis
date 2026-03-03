@@ -1,5 +1,5 @@
 # Community-Development-M-And-E-Analysis
-I replicated a real world #NGO Monitoring & Evaluation system using a 1200 row community development dataset.
+I replicated a real world NGO Monitoring & Evaluation system using a 1200 row community development dataset.
 
 The goal was to answer critical program questions such as:
 
